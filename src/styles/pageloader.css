@@ -1,0 +1,10 @@
+.pageloader {
+    background-color: beige;
+    height: 100em;
+    padding: 1em;
+    margin-top: 3em;
+}
+
+.page h1 {
+    margin: 0.5em;
+}

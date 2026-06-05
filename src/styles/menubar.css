@@ -1,0 +1,32 @@
+.menubar {
+    background-color: aquamarine;
+    padding: 1em;
+    display: flex;
+    box-shadow: 0px 10px 13px -7px #000000;
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+    top: 0;
+    left: 0;
+}
+
+.site-logo {
+    color: blue;
+    width: 100px;
+    padding-right: 16px;
+}
+
+.menubar ul {
+  display: flex;          /* Aligns list items horizontally */
+  align-items: center;
+  list-style-type: none;  /* Removes the default bullet points */
+  padding: 0;             /* Removes default browser padding */
+  margin: 0;              /* Removes default browser margin */
+  gap: 15px;              /* Easily adds space between items */
+}
+
+.site-title {
+    font-weight: 600;
+    font-size: x-large
+}
+
